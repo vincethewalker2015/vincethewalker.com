@@ -10,8 +10,11 @@
 <meta property="og:title" content="Mercantiworld | Rails E-commerce Engineering Case Study">
 <meta property="og:description" content="Mercantiworld engineering case study: Rails 8 and Hotwire, a Next.js headless approach, payment architecture, k6 load tests and Bullet N+1 fixes.">
 <meta property="og:url" content="https://vincethewalker.com/mercantiworld.html">
-<meta property="og:image" content="https://vincethewalker.com/images/mercantiworld.png">
+<meta property="og:image" content="https://vincethewalker.com/images/mercantiworld.webp">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Laila:400,700|Source+Sans+Pro:300,600,700&amp;display=swap">
 <link rel="stylesheet" href="assets/css/portfolio.css"><link rel="icon" href="images/vwa.png" type="image/png">
 <script src="assets/js/portfolio-nav.js" defer></script>
 </head>
@@ -19,7 +22,7 @@
 <header class="top"><div class="wrap nav"><nav aria-label="Main navigation"><a href="index.html">Home</a><a href="index.html#work">Projects</a><a href="index.html#contact">Contact</a></nav></div></header>
 <main id="main"><header class="case-hero"><div class="wrap"><p class="eyebrow">Engineering case study / Founded commercial product</p><h1>Mercantiworld</h1><p class="lead">Building bespoke commerce infrastructure for brands whose operational needs have outgrown template-driven online shops.</p><div class="stats"><div><strong>2 approaches</strong><span>Hotwire and headless Next.js</span></div><div><strong>Rails 8</strong><span>Commerce foundation</span></div><div><strong>60% / 40%</strong><span>Self-written / agent-assisted code (estimate)</span></div></div></div></header>
 <div class="wrap section case-body">
-<img class="case-image" src="images/mercantiworld.png" alt="Mercanti Shop demonstration storefront" loading="lazy"><p class="case-caption">Mercanti Shop: the demonstration storefront built on Mercantiworld’s bespoke e-commerce platform.</p>
+<img class="case-image" src="images/mercantiworld.webp" srcset="images/mercantiworld-800.webp 800w, images/mercantiworld.webp 2048w" sizes="(max-width: 700px) calc(100vw - 32px), (max-width: 898px) calc(100vw - 48px), 850px" width="2048" height="1087" alt="Mercanti Shop demonstration storefront" loading="lazy" decoding="async"><p class="case-caption">Mercanti Shop: the demonstration storefront built on Mercantiworld’s bespoke e-commerce platform.</p>
 <section><p class="eyebrow">01 / Commercial problem</p><h2>Beyond plugin-driven commerce</h2><p>The original ambition was to create a bespoke web shop with better performance and greater operational flexibility than a typical WooCommerce implementation. In a competitive market, the problem was not simply displaying products and accepting orders: it was allowing pricing, fulfilment, custom product workflows and business processes to evolve without an expanding chain of plugins and workarounds.</p><p>Mercantiworld's current positioning is deliberately focused on client-specific builds for growing retail brands. The application provides a reusable engineering foundation while implementations can be adapted to each client's products, customer journeys and operations.</p></section>
 <section><p class="eyebrow">02 / Architectural options</p><h2>Two frontends, one commerce domain</h2><p>I explored two implementation approaches rather than treating a frontend framework as a fixed answer to every client's needs.</p>
 <div class="architecture" aria-label="Two Mercantiworld architectural approaches"><div><strong>Rails + Hotwire</strong><p>Server-rendered storefront and administration, with Turbo and Stimulus for responsive interactions and a comparatively simple application boundary.</p></div><div><strong>Rails API + Next.js</strong><p>React/Next.js storefront consuming the Rails commerce API, allowing a separately developed frontend while retaining Rails ownership of core business operations.</p></div><div class="core">Shared design principles · Pricing, orders, payments, shipping and customer operations</div></div>
